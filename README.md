@@ -1,16 +1,39 @@
-## Hi there 👋
+# 👨‍💻 Евгений | Системный аналитик & ML-инженер
 
-<!--
-**Evmor/evmor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Привет! Я специалист в области **биометрической идентификации**, **компьютерного зрения** и **автоматизации бизнес-процессов**. Моя цель - превращать сложные данные в точные алгоритмы, а рутину - в надежные скрипты.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Ключевые компетенции
+
+| Направление | Описание |
+| :--- | :--- |
+| **🔬 Биометрическая идентификация** | Разработка алгоритмов распознавания лиц, голоса и поведения. Классификация и верификация биометрических шаблонов. |
+| **📊 Информационный анализ** | Сбор, очистка и визуализация данных. Построение дашбордов и ETL-процессов для выявления скрытых паттернов. |
+| **🧠 Сверточные нейросети (CNN)** | Проектирование архитектур (ResNet, EfficientNet) для задач классификации, детекции и сегментации изображений. Трансферное обучение и дообучение моделей. |
+| **⚙️ Автоматизация** | Создание пайплайнов обработки данных, оркестрация задач, автоматизация отчетности и интеграция с внешними API. |
+
+---
+
+## 🛠 Инструментарий
+
+### Основные языки и фреймворки
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Библиотеки для ML/CV
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+### Базы данных и автоматизация
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+> *"Автоматизация - это не про то, чтобы заменить людей. Это про то, чтобы освободить их для творчества."*
+> 
